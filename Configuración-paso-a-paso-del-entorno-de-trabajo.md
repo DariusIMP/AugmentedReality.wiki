@@ -40,6 +40,7 @@ Unity trabaja con el concepto de “Escenas”. Dentro de las escenas, se agrega
 
 <IMAGE 1>
 
+
 Imagen 1: Instalación de Unity con compatibilidad con Vuforia
 
 Luego de instalar el framework hay que proceder a crear un proyecto nuevo para empezar a trabajar. Se puede seguir estos pasos aquí.
@@ -67,7 +68,44 @@ Esto lo que hace es agregar el objeto “cámara” (parte de Vuforia) que se ut
 
 <IMAGE 3>
 
+### Añadir targets en la escena
+- Para agregar un ImageTarget ir a: GameObject → Vuforia Engine → Image. Esto crea una objeto que va a contener a nuestra imagen que funcione como “Image Target”.
 
+- A continuación queremos poder agregar una imagen para poder hacer el seguimiento. Para eso volvemos a la base de datos que creamos en Vuforia, luego “Target Manager” → Click en la base de datos que hayamos creado y luego “Add Target”. Para agregar el target además de elegir la imagen que queramos, hay que darle el tamaño en “unidades de la escena”, cada unidad de la escena es 1m. Así que tenemos que poner la escala que corresponda dependiendo del tamaño de nuestra imagen.
+
+- Luego de hacer este paso el sistema pregunta si se quiere importar una base de objetos default. Esto puede servir para tener objetos de prueba.
+Ir a Vuforia, agregar un elemento a la base de datos, descargarlo, importarlo desde el proyecto y elegir, parados sobre el elemento, que el database sea el nuestro y no el default (ver imagen):
+
+<IMAGE 4>
+
+
+- Para importarlo si no se abre automáticamente el cuadro de diálogo, ir al lugar donde se descargó y hacerle doble click.
+
+- Luego en Assets → resources arrastrando y soltando desde cualquier carpeta, agregar la imagen objetivo que queremos que aparezca al seguir nuestro ImageTarget.
+
+- A continuación en la zona del panel de “project” justo debajo de la escena, parados en Assets → resources hacer click derecho → create → material y ponerle un nombre que puede coincidir con el de la imagen objetivo.
+
+- Parados sobre el nuevo “material” creado hacer click y sin soltar arrastrar la imagen objetivo hasta el tilde de la zona de configuración del material, llamado “Albedo” (ver imagen):
+
+<IMAGE 5>
+
+
+- Luego click derecho sobre el elemento ImageTarget y crear un elemento “quad” que será el contendor para el “material”.
+
+- Arrastrar el “material” creado al elemento “quad” del ImageTarget.
+
+Luego de haber seguido estos pasos, se le puede dar play a la escena, escena y al mostrar frente a la webcam el elemento impreso coincidente con el objeto que se cargó de la base de datos de Vuforia, se podrá apreciar que aparece en pantalla y se le hace seguimiento al mover el patrón frente a la webcam, del elemento cargado como “imagen objetivo”.
+
+## Unity
+- https://docs.unity3d.com/Manual/vuforia_get_started_project_setup.html
+- https://unity3d.com/partners/vuforia
+
+## Vuforia
+- https://library.vuforia.com/getting-started/overview.html
+- https://library.vuforia.com/articles/Training/getting-started-with-vuforia-in-unity.html
+- https://library.vuforia.com/articles/Solution/How-To-Work-with-Device-Databases
+- https://engine.vuforia.com/features.html
+- https://developer.vuforia.com/vui/develop/databases
 
 
 
