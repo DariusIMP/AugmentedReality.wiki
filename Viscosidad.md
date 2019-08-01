@@ -1,6 +1,6 @@
 [comment]: # (Para generar ecuaciones en Latex sin tener que guardar las imágenes, utilizar https://www.codecogs.com/latex/eqneditor.php. Abajo de la página se puede copiar el link a la imagen gif seleccionando "URL Encoded")
 
-# Viscosidad
+
 
 ## 1. Introducción
 La aplicación de Viscosidad se desarrolló para el departamento de Química con el objetivo de ilustrar y comparar la caída de un objeto (una canica específicamente) en un medio viscoso.  
