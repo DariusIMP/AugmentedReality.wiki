@@ -14,9 +14,11 @@ En el laboratorio, los alumnos utilizan un tubo de casi dos metros de alto, llen
 ### 3.1. Diagrama de cuerpo libre
 Para cualquier objeto que cae en un líquido viscoso el diagrama de cuerpo libre (DCL) contempla tres fuerzas: el peso (P, hacia abajo), la fuerza de empuje (Fe, hacia arriba) y la fuerza de arrastre (Fa, hacia arriba) ("drag force" en inglés). Las expresiones para cada una son las siguientes:
 
-![equation](https://latex.codecogs.com/gif.latex?P%3Dm*g)  
-![equation](https://latex.codecogs.com/gif.latex?F_e%3D%5Crho%20%5C%20V%20%5C%20g%20%3D%20g%20%5C%20%5Crho%20%5C%20%5Cfrac%7B1%7D%7B6%7D%20%5C%20%5Cpi%20%5C%20D%5E3)  
-![equation](https://latex.codecogs.com/gif.latex?F_a%20%3D%20%5Cfrac%7B1%7D%7B2%7D%20%5C%20%5Crho_%7B%20%7D%20%5C%20v_y%5E2%20%5C%20C_D%20%5C%20A_%7Bseccion%7D%20%3D%20%5Cfrac%7B1%7D%7B2%7D%20%5C%20%5Crho_%7B%20%7D%20%5C%20v_y%5E2%20%5C%20C_D%20%5C%20%5Cfrac%7B%5Cpi%7D%7B4%7D%20%5C%20D%5E2)  
+![equation](https://latex.codecogs.com/gif.latex?P%3Dmg)
+
+![equation](https://latex.codecogs.com/gif.latex?F_e%3D%5Crho%20V%20g%20%3D%20g%20%5Crho%20%5Cfrac%7B1%7D%7B6%7D%20%5Cpi%20D%5E3)
+
+![equation](https://latex.codecogs.com/gif.latex?F_a%20%3D%20%5Cfrac%7B1%7D%7B2%7D%20%5Crho_%7B%20%7D%20%5C%20v_y%5E2%20%5C%20C_D%20%5C%20A_%7Bseccion%7D%20%3D%20%5Cfrac%7B1%7D%7B2%7D%20%5C%20%5Crho_%7B%20%7D%20%5C%20v_y%5E2%20%5C%20C_D%20%5C%20%5Cfrac%7B%5Cpi%7D%7B4%7D%20%5C%20D%5E2)  
 
 Algunas variables: _rho_ es la densidad del medio (líquido) en ambos casos; _V_ se refiere al volúmen de la esfera; _A_seccion_ se refiere al área de sección del cuerpo, que para el caso de una esfera es el área de un círculo; y _C_D_ se denomina al coeficiente de arrastre.
 
