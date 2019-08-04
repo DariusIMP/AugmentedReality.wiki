@@ -38,8 +38,7 @@ Unity trabaja con el concepto de “Escenas”. Dentro de las escenas, se agrega
 
 - Primero hay que descargar el framework correspondiente a la versión de sistema operativo que tengamos. Hay varias versiones pagar por lo cual hay que descargar desde donde dice que es para uso personal que aplica a un caso académico también. En este punto hay que estar seguro que se agrega la compatibilidad con Android y también la integración con Vuforia, tildando los correspondientes checkboxes, como se puede ver en la siguiente imagen: 
 
-<IMAGE 1>
-
+![](https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/unity-installation.png)
 
 Imagen 1: Instalación de Unity con compatibilidad con Vuforia
 
@@ -55,8 +54,7 @@ Se ingresa a la aplicación
 
 - Una vez que cargan todos los componentes del proyecto, se debe ir a: GameObject → Vuforia Engine → AR Camera, como puede verse en la figura:
 
-
-<IMAGE 2>
+![](https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/creacion%20de%20proyecto.png)
 
 Esto lo que hace es agregar el objeto “cámara” (parte de Vuforia) que se utilizará para reconocer targets en la escena.
 
@@ -66,7 +64,7 @@ Esto lo que hace es agregar el objeto “cámara” (parte de Vuforia) que se ut
 
 - Finalmente, teniendo seleccionado “AR Camera”, ir abajo en el menú de la columna derecha, clickear en Vuforia Configurations y luego pegar la key licence en el cuadro de diálogo que figura en la imagen 3.
 
-<IMAGE 3>
+![](https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/add%20licence%20key.png)
 
 ### Añadir targets en la escena
 - Para agregar un ImageTarget ir a: GameObject → Vuforia Engine → Image. Esto crea una objeto que va a contener a nuestra imagen que funcione como “Image Target”.
@@ -76,8 +74,7 @@ Esto lo que hace es agregar el objeto “cámara” (parte de Vuforia) que se ut
 - Luego de hacer este paso el sistema pregunta si se quiere importar una base de objetos default. Esto puede servir para tener objetos de prueba.
 Ir a Vuforia, agregar un elemento a la base de datos, descargarlo, importarlo desde el proyecto y elegir, parados sobre el elemento, que el database sea el nuestro y no el default (ver imagen):
 
-<IMAGE 4>
-
+![](https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/image_target.png)
 
 - Para importarlo si no se abre automáticamente el cuadro de diálogo, ir al lugar donde se descargó y hacerle doble click.
 
@@ -87,8 +84,7 @@ Ir a Vuforia, agregar un elemento a la base de datos, descargarlo, importarlo de
 
 - Parados sobre el nuevo “material” creado hacer click y sin soltar arrastrar la imagen objetivo hasta el tilde de la zona de configuración del material, llamado “Albedo” (ver imagen):
 
-<IMAGE 5>
-
+![](https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/material.png)
 
 - Luego click derecho sobre el elemento ImageTarget y crear un elemento “quad” que será el contendor para el “material”.
 
