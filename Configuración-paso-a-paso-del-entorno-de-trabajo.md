@@ -103,5 +103,6 @@ Luego de haber seguido estos pasos, se le puede dar play a la escena, escena y a
 - https://engine.vuforia.com/features.html
 - https://developer.vuforia.com/vui/develop/databases
 
-
+## Tips y error handlings
+- Para poder trabajar más ágilmente se puede configurar el proyecto para mostrar directamente el aumento sin necesidad de enfocar el Image o Model Target. Para esto, desactivar las componentes _Image/Model Target Behaviour_ y _Default Trackable Event Handler_
 
