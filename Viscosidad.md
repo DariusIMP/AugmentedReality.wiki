@@ -16,7 +16,7 @@ Para cualquier objeto que cae en un líquido viscoso el diagrama de cuerpo libre
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/viscosidad_dcl.jpg" alt="drawing" width="512" width="50%">
+<img src="https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/viscosidad_dcl.jpg" alt="drawing" width="512">
 
 <br/><br/>
 
@@ -26,7 +26,7 @@ Para cualquier objeto que cae en un líquido viscoso el diagrama de cuerpo libre
 
 ![equation](https://latex.codecogs.com/gif.latex?F_a%20%3D%20%5Cfrac%7B1%7D%7B2%7D%20%5Crho_%7B%20%7D%20%5C%20v_y%5E2%20%5C%20C_D%20%5C%20A_%7Bseccion%7D%20%3D%20%5Cfrac%7B1%7D%7B2%7D%20%5C%20%5Crho_%7B%20%7D%20%5C%20v_y%5E2%20%5C%20C_D%20%5C%20%5Cfrac%7B%5Cpi%7D%7B4%7D%20%5C%20D%5E2)  
 
-Algunas variables: _rho_ es la densidad del medio (líquido) en ambos casos; _V_ se refiere al volúmen de la esfera; _A_seccion_ se refiere al área de sección del cuerpo, que para el caso de una esfera es el área de un círculo; y _C_D_ se denomina al coeficiente de arrastre.
+Algunas variables: _rho_ es la densidad del medio (fluido) en ambos casos; _V_ se refiere al volumen de la esfera; _A_seccion_ se refiere al área de sección del cuerpo, que para el caso de una esfera es el área de un círculo; y _C_D_ se denomina al coeficiente de arrastre.
 
 (Nota aparte: el área utilizada para calcular la fuerza de arrastre no siempre se calcula igual.  Por ejemplo, en el caso de automóviles, el área que se utiliza es la sección frontal del cuerpo, mientras que en el caso de alas de aviones se utiliza el área completa de las mismas. En nuestro caso, utilizamos la sección frontal de la esfera, que resulta en un círculo.)
 
