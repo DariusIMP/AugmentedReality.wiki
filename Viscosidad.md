@@ -1,4 +1,4 @@
-[comment]: # (Para generar ecuaciones en Latex sin tener que guardar las imágenes, utilizar https://www.codecogs.com/latex/eqneditor.php. Abajo de la página se puede copiar el link a la imagen gif seleccionando "URL Encoded")
+[comment]: # (Para generar ecuaciones en Latex sin tener que guardar las imágenes, utilizar `https://www.codecogs.com/latex/eqneditor.php`. Abajo de la página se puede copiar el link a la imagen gif seleccionando "URL Encoded")
 
 
 
@@ -12,7 +12,13 @@ En el laboratorio, los alumnos utilizan un tubo de casi dos metros de alto, llen
 ## 3. Teoría física
 
 ### 3.1. Diagrama de cuerpo libre
-Para cualquier objeto que cae en un líquido viscoso el diagrama de cuerpo libre (DCL) contempla tres fuerzas: el peso (P, hacia abajo), la fuerza de empuje (Fe, hacia arriba) y la fuerza de arrastre (Fa, hacia arriba) ("drag force" en inglés). Las expresiones para cada una son las siguientes:
+Para cualquier objeto que cae en un líquido viscoso el diagrama de cuerpo libre (DCL) contempla tres fuerzas: el peso, la fuerza de empuje y la fuerza de arrastre ("drag force" en inglés). El diagrama y las expresiones para cada fuerza se ilustran a continuación:  
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/viscosidad_dcl.jpg" alt="drawing" width="512" width="50%">
+
+<br/><br/>
 
 ![equation](https://latex.codecogs.com/gif.latex?P%3Dmg)
 
