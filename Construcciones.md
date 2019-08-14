@@ -7,7 +7,7 @@ El proyecto de Construcciones consta en poder filmar un plano de construcción y
 
 La funcionalidad de esta aplicación se limita a aumentar el edificio sobre la hoja de papel y mostrar cómo se distribuyen las cargas de las losas por las columnas y vigas. Toda esta información se presenta en forma de slides (o diapositivas) que se van controlando con dos botones (para ir a la siguiente o a la anterior). Dada la reducida complejidad la interfaz de usuario es muy sencilla. A continuación se ilustra una captura de pantalla y se explican los botones presentes
 
-<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/construcciones_init.jpg">
+<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Construcciones/init.jpg" width=512>
 
 En el panel de la izquierda se pueden observar dos botones: el de proyectos y el de salida. Como todas las aplicaciones del proyecto UBATIC, el botón de **proyectos** permite navegar entre otros proyectos (Sistema Planetario y Peralte). El botón de **salida** permite cerrar la aplicación. Además, abajo a la derecha se encuentra el botón de **foco**, el cual permite enfocar la imagen con mejor calidad. Es especialmente útil para dispositivos cuyas cámaras no sean de gama alta.
 
@@ -20,11 +20,11 @@ Las slides que la aplicación contiene visualizan:
 - Visualización de las paredes y los puntos de presión sobre las columnas
 - Los gráficos de carga en función de la posición de cada viga
 
-<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/construcciones_edificio_ext.jpg">
+<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Construcciones/edificio_ext.jpg" width=512>
 
-<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/construcciones_cargas_columnas.jpg">
+<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Construcciones/cargas_columnas.jpg" width=512>
 
-<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/construcciones_cargas_vigas.jpg">
+<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Construcciones/cargas_vigas.jpg" width=512>
 
 
 ## Estructura del proyecto
