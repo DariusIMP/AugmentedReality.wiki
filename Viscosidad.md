@@ -11,7 +11,7 @@ Una vez abierta la aplicación el usuario debe apuntar con su cámara al código
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/Viscosidad/start.jpg" alt=“drawing” width=450>
+<img src="https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/Viscosidad/augment.jpg" alt=“drawing” width=450>
 
 <br/><br/>
 
@@ -23,7 +23,7 @@ Arriba a la derecha se puede observar una cámara en zoom que sigue a la bola ca
 
 <br/>
 
-<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Viscosidad/falling.jpg" width=450>
+<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Viscosidad/limit.jpg" width=450>
 
 <br/><br/>
 
@@ -31,7 +31,7 @@ El último elemento es el botón de configuraciones, donde se pueden modificar l
 
 <br/>
 
-<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Viscosidad/markers.jpg" width=450>
+<img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Viscosidad/params.jpg" width=450>
 
 <br/><br/>
 
