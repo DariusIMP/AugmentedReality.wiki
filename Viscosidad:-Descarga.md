@@ -1,6 +1,6 @@
 ### Links de descarga  
 
-Los siguientes links incluyen las aplicaciones para Android y iOS. Para instalarlas se tiene que abrir el respectivo archivo desde el dispositivo móbil. Se recomienda para mayor facilidad descargarlos directamente desde dicho dispositivo.
+Los siguientes links incluyen las aplicaciones del proyecto de **Viscosidad** para Android y iOS. Para instalarlas se tiene que abrir el respectivo archivo desde el dispositivo móbil. Se recomienda para mayor facilidad descargarlos directamente desde dicho dispositivo.
 
 - [Android]()
 - [iOS]()
