@@ -1,6 +1,6 @@
 ### Links de descarga  
 
-Los siguientes links incluyen las aplicaciones del proyecto de **Viscosidad** para Android y iOS. Para instalarlas se tiene que abrir el respectivo archivo desde el dispositivo móbil. Se recomienda para mayor facilidad descargarlos directamente desde dicho dispositivo para poder abrirlo fácilmente.
+Los siguientes links incluyen las aplicaciones del proyecto de **Viscosidad** para Android. Para instalarlas se tiene que abrir el respectivo archivo desde el dispositivo móbil. Se recomienda para mayor facilidad descargarlos directamente desde dicho dispositivo para poder abrirlo fácilmente.
 
 - [Android](https://github.com/DMaitia/AugmentedReality/releases/download/viscosidad-1.0/viscosidad.apk)
 
