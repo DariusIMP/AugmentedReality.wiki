@@ -9,4 +9,4 @@ Para realizar el aumento virtual es necesario descargar el [plano](https://githu
 
 ### Manual de usuario
 
-El siguiente [link](https://github.com/DMaitia/AugmentedReality/wiki/Construcciones#manual-de-usuario) redirige a la documentación que enseña cómo utilizar el aplicativo
+El siguiente [link](https://github.com/DMaitia/AugmentedReality/wiki/Construcciones:-manual-de-usuario) redirige a la documentación que enseña cómo utilizar el aplicativo
