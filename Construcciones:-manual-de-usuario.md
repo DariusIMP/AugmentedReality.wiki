@@ -1,5 +1,3 @@
-## Manual de usuario
-
 La funcionalidad de esta aplicación se limita a aumentar el edificio sobre la hoja de papel y mostrar cómo se distribuyen las cargas de las losas por las columnas y vigas. Toda esta información se presenta en forma de diapositivas (o slides) que se van controlando con dos botones (para ir a la siguiente o a la anterior). Dada la reducida complejidad la interfaz de usuario es muy sencilla. A continuación se ilustra una captura de pantalla y se explican los botones presentes
 
 <img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Construcciones/start.jpg" width=640>
