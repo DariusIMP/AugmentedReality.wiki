@@ -19,4 +19,6 @@ Las diapositivas que la aplicación contiene visualizan:
 
 <img src="https://github.com/DMaitia/AugmentedReality/blob/master/Documentation/Images/Construcciones/momentos.jpg" width=640>
 
+<br/><br/>
+
 Además, para cada diapositiva se puede reproducir un audio explicativo que amplía los conceptos ilustrados
