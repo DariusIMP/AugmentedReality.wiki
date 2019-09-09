@@ -5,9 +5,11 @@
 La aplicación de Viscosidad se desarrolló para el departamento de Química con el objetivo de ilustrar y comparar la caída de un objeto (una canica de vidrio específicamente) en un medio viscoso.  
 En el laboratorio, los alumnos utilizan un tubo de casi dos metros de alto, lleno de un líquido viscoso y miden el tiempo desde que la canica entra al líquido hasta que llega al fondo. Con estas mediciones y datos previamente conocidos los alumnos pueden calcular la viscosidad de dicho líquido, y comparar sus cálculos con los de la realidad. La aplicación busca hacer una comparación entre el modelo aumentado y la realidad, de manera tal de tener comparaciones.
 
+
 ## 2. Manual de usuario
 
-El manual de usuario se encuentra en el siguiente (link)[https://github.com/DMaitia/AugmentedReality/wiki/Viscosidad:-manual-de-usuario]  
+El manual de usuario se encuentra en el siguiente [link](https://github.com/DMaitia/AugmentedReality/wiki/Viscosidad:-manual-de-usuario)  
+
 
 ## 3. Teoría física
 
