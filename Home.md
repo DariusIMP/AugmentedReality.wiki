@@ -11,3 +11,5 @@ Documentación oficial para los proyectos de Realidad Aumentada orientada a la e
 ### [Viscosidad](https://github.com/DMaitia/AugmentedReality/wiki/Viscosidad)
 
 ### [Construcciones](https://github.com/DMaitia/AugmentedReality/wiki/Construcciones)
+
+### [Óptica geométrica](https://github.com/DMaitia/AugmentedReality/wiki/%C3%93ptica-geom%C3%A9trica)
