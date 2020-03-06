@@ -29,7 +29,7 @@ En general, cuando la luz llega a la superficie de discontinuidad de dos medios 
 **1º Ley**: "El rayo incidente I, la normal N y el rayo reflejado R son coplanares"  
 **2º Ley**: "El ángulo de incidencia i es igual al ángulo de reflexión r"  (i = r)
 
-<img src="https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/Optica/reflexion.PNG">
+<img src="https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/Optica/reflection.PNG">
 
 Aquí tenemos que hacer mención que no todas las reflexiones cumplen con las leyes anteriores. Si estas leyes se cumplen, la reflexión que se produce la vamos a llamar reflexión especular. Hay superficies que reflejan de manera totalmente difusa (las superficies opacas) y otras que si bien tienen brillo son bastantes difusas también (ver figura).
 
