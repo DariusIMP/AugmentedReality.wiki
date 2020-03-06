@@ -9,7 +9,7 @@ El manual de usuario se encuentra en el siguiente [link](https://github.com/DMai
 
 ## 3. Teoría física
 
-
+La explicación de la teoría física del problema se encuentra en el siguiente [link](https://github.com/DMaitia/AugmentedReality/wiki/%C3%93ptica-geom%C3%A9trica:-teor%C3%ADa-f%C3%ADsica)
 
 ## 4. Estructura del proyecto
 
