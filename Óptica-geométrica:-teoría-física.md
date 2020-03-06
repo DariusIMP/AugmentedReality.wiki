@@ -61,8 +61,9 @@ De la definición de índice de refracción absoluto surge una nueva expresión 
 
 ## Algunas definiciones  
 
-OBJETO: es un punto que es el centro del haz de rayos incidente en un elemento óptico (espejos, dioptras, lentes, etc) en estudio.  
-IMAGEN (de un punto objeto): es el centro del haz de rayos que sale del elemento óptico en estudio (también se llama conjugado del punto objeto).  
+* **Objeto**: es un punto que es el centro del haz de rayos incidente en un elemento óptico (espejos, dioptras, lentes, etc) en estudio.  
+* **Imagen** (de un punto objeto): es el centro del haz de rayos que sale del elemento óptico en estudio (también se llama conjugado del punto objeto).  
+
 Si por el centro del haz pasan realmente los rayos, entonces el objeto o la imagen se llaman “reales”. En cambio, si lo que pasan son las prolongaciones de los rayos, que indican la dirección del haz, la imagen o el objeto se llaman virtuales (ver figura).
 
 <img src="https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/Optica/rayos_reales_virtuales.PNG">  
