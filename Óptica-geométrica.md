@@ -1,17 +1,12 @@
-## 1. Introducción
-
-
-
-
-## 2. Manual de usuario
+## 1. Manual de usuario
 
 El manual de usuario se encuentra en el siguiente [link](https://github.com/DMaitia/AugmentedReality/wiki/%C3%93ptica-geom%C3%A9trica:-manual-de-usuario)
 
-## 3. Teoría física
+## 2. Teoría física
 
 La explicación de la teoría física del problema se encuentra en el siguiente [link](https://github.com/DMaitia/AugmentedReality/wiki/%C3%93ptica-geom%C3%A9trica:-teor%C3%ADa-f%C3%ADsica)
 
-## 4. Estructura del proyecto
+## 3. Estructura del proyecto
 
 Debido a que cada lente tiene propiedades distintas (distancia focal y tipo de lente), es necesario hacer un aumento por cada lente. Esto implica que cada lente debe tener un _image target_ distinto, y una lógica para dibujar los trazos distinta. Para el caso, hay cuatro targets: _Converging Lens Target_, _Diverging Lens Target_, _Convex Mirror Target_ y _Concave Mirror Target_. Cada target tiene uno o dos hijos:
 
