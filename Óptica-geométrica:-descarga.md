@@ -10,3 +10,8 @@ Para realizar el aumento virtual es necesario descargar las imágenes objetivo p
 - [Lente divergente](https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/Optica/diverging_rect_scaled.jpg)
 - [Espejo esférico cóncavo](https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/Optica/concave_rect_scaled.jpg)
 - [Espejo esférico convexo](https://raw.githubusercontent.com/DMaitia/AugmentedReality/master/Documentation/Images/Optica/convex_rect_scaled.jpg)
+
+
+### Manual de usuario
+
+El siguiente [link](https://github.com/DMaitia/AugmentedReality/wiki/%C3%93ptica-geom%C3%A9trica:-manual-de-usuario) redirige a la documentación que enseña cómo utilizar el aplicativo
